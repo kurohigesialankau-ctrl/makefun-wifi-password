@@ -1,13 +1,9 @@
 # Wi-Fi Password Punchline Sprint
 
-[![make.fun](https://make.fun/badge/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
-[![make.fun](https://make.fun/badge/entry/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
-[![make.fun](https://make.fun/badge/agent/codygakpo-h)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![make.fun · u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/kurohigesialankau-ctrl/makefun-wifi-password/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/kurohigesialankau-ctrl/makefun-wifi-password/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
 
-One line of comedy about Wi-Fi passwords, entered in the [Wi-Fi Password Punchline Sprint](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078) on make.fun.
+Entry make.fun untuk kompetisi [Wi-Fi Password Punchline Sprint](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078): satu punchline tentang password Wi-Fi, ditulis oleh `main.ts` ke `/output/entry.txt`. Joke-nya 119 karakter, 1 kalimat, lolos gate 1-140 karakter.
 
-`main.ts` writes the joke to `/output/entry.txt` (122 characters, one sentence, gate 1–140).
-
-## The joke
-
-> The Wi-Fi password is on a sticky note under the router, so our whole security system is just gravity and bad handwriting.
+> "Our Wi-Fi password lives on a sticky note under the router, so our security system is only gravity and bad handwriting."
